@@ -1,0 +1,20 @@
+{
+  "name": "sync-engine-poc",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Learning project: building a local-first sync engine from first principles, aimed at a multi-terminal POS.",
+  "type": "module",
+  "packageManager": "pnpm@9.10.0",
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -b"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

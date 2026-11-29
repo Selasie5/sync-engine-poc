@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+*.db
+*.db-journal
+*.sqlite
+.env
+.DS_Store

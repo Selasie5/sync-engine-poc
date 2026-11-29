@@ -1,0 +1,11 @@
+{
+  "name": "@sync/client",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Client runtime: local store, outbox, sync loop, reactive queries.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": { "build": "tsc -b" },
+  "dependencies": { "@sync/core": "workspace:*" }
+}

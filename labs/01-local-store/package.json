@@ -1,0 +1,9 @@
+{
+  "name": "@labs/01-local-store",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "speed": "tsx speed.ts",
+    "crash": "tsx crash.ts"
+  }
+}

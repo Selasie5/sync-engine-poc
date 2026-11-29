@@ -11,3 +11,5 @@ coverage/
 # Docs stay local only
 docs/
 *.md
+*.db-wal
+*.db-shm

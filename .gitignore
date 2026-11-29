@@ -11,5 +11,6 @@ coverage/
 # Docs stay local only
 docs/
 *.md
+!/README.md
 *.db-wal
 *.db-shm

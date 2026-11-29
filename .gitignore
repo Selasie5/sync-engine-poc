@@ -7,3 +7,7 @@ coverage/
 *.sqlite
 .env
 .DS_Store
+
+# Docs stay local only
+docs/
+*.md
